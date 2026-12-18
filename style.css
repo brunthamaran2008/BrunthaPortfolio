@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f3ff;
+    color: #242044;
+}
+
+/* Navigation */
+header {
+    background: rgba(255,255,255,0.95);
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 20px rgba(60,40,120,0.08);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    font-size: 28px;
+    color: #7654e8;
+    font-weight: 800;
+}
+
+nav a {
+    text-decoration: none;
+    color: #393052;
+    margin-left: 25px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #7654e8;
+}
+
+/* Home */
+#home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 8%;
+    gap: 40px;
+    background: linear-gradient(135deg, #eee9ff, #fff0f7, #e9f5ff);
+}
+
+.hero-content h3 {
+    color: #7654e8;
+    font-size: 25px;
+}
+
+.hero-content h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 800;
+    background: linear-gradient(90deg, #7654e8, #e05ca8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 10px 0;
+}
+
+.hero-content h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    margin: 15px 0;
+    color: #655c78;
+}
+
+.hero-image img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 7px solid white;
+    box-shadow: 0 15px 40px rgba(100,70,180,0.2);
+    transition: 0.4s;
+}
+
+.hero-image img:hover {
+    transform: translateY(-8px);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav div {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    #home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 45px 6%;
+    }
+
+    .hero-image img {
+        width: 230px;
+        height: 270px;
+    }
+    /* About Section */
+
+}
+/* About Section */
+#about {
+    padding: 80px 10%;
+    text-align: center;
+    background: white;
+}
+
+#about h2 {
+    font-size: 36px;
+    color: #7654e8;
+    margin-bottom: 25px;
+}
+
+#about p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #655c78;
+}
+/* Skills Section */
+#skills {
+    padding: 80px 8%;
+    text-align: center;
+    background: #f5f3ff;
+}
+
+#skills h2 {
+    font-size: 36px;
+    color: #7654e8;
+    margin-bottom: 40px;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.skill-card {
+    background: white;
+    padding: 30px;
+    width: 200px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(100,70,180,0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    background: #7654e8;
+    color: white;
+}
+
+.skill-card p {
+    margin-top: 10px;
+    font-size: 14px;
+}
+/* Education Section */
+#education {
+    padding: 80px 8%;
+    text-align: center;
+    background: white;
+}
+
+#education h2 {
+    font-size: 36px;
+    color: #7654e8;
+    margin-bottom: 35px;
+}
+
+.education-card {
+    background: #f5f3ff;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 650px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(100,70,180,0.08);
+}
+
+.education-card h3 {
+    color: #7654e8;
+    margin-bottom: 12px;
+}
+
+.education-card p {
+    margin: 8px;
+    color: #655c78;
+}
+/* Contact Section */
+#contact {
+    padding: 70px 8%;
+    text-align: center;
+    background: #f5f3ff;
+}
+
+#contact h2 {
+    font-size: 36px;
+    color: #7654e8;
+    margin-bottom: 30px;
+}
+
+#contact p {
+    margin: 15px;
+    font-size: 17px;
+}
+
+#contact a {
+    color: #7654e8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background: #292044;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
